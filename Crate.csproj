@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><Loader Condition="'$(Loader)' == ''">$(PCBS2_ROOT)\BepInEx</Loader><TargetFramework>net6.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
+<ItemGroup><EmbeddedResource Include="foil87.bin" LogicalName="foil87.bin"/><Compile Include="FanShop.cs"/><Compile Include="Helios87.cs"/><EmbeddedResource Include="Icons55.bin" LogicalName="Icons55.bin"/><EmbeddedResource Include="Fan53.bin" LogicalName="Fan53.bin"/><Compile Include="Crate.cs"/><Compile Include="Wiring.cs"/><Compile Include="Routes.cs"/><Compile Include="Guide.cs"/><Compile Include="Toolbar.cs"/><Compile Include="ScreenPixels.cs"/><Compile Include="Panel.cs"/><Compile Include="Artwork.cs"/><Compile Include="MachineStore.cs"/><Compile Include="Telemetry.cs"/><Reference Include="$(Loader)/interop/*.dll;$(Loader)/core/BepInEx*.dll;$(Loader)/core/0Harmony.dll;$(Loader)/core/Il2CppInterop*.dll" Private="false"/></ItemGroup>
+</Project>
+
+
+
+
+

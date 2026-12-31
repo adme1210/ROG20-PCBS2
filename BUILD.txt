@@ -1,0 +1,8 @@
+ROG Edition 20 RC15.16 packaging revision 3
+Windows x64. Game PCBS2 1.17.0. Use your own game installation with BepInEx IL2CPP x64 be.794 initialized once. Game libraries are not redistributed here.
+Install .NET SDK 7 with net6 targeting pack. In this directory run
+dotnet build Crate.csproj -c Release -p:Loader="C:\Games\PCBS2\BepInEx"
+Replace Loader with your BepInEx directory. Output bin/Release/net6.0/Crate.dll. The .bin files are embedded artwork. Build paths and SDK versions may affect hashes.
+GUI bootstrapper only, from a .NET Framework developer prompt
+csc /target:winexe /reference:System.Windows.Forms.dll /out:ROG20-Setup.exe Launcher.cs
+The bootstrapper starts the packaged Python interpreter. The readable setup.py and start.py ship in the respective archives. The loader URL and expected SHA256 are in start.py. Game changes use Windows MSDelta and files.json with original, installed and payload hashes.

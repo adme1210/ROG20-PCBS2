@@ -1,0 +1,200 @@
+{
+ "PCBS2_Data/globalgamemanagers": [
+  "f23029f806558b3cb547fa9b50fee571d9b2154a6c9372626ff4309993dca28b",
+  "e96fe0c36613e254c91556fd5fbbb6b7b71872fb9dbdb98de2bc457b19f434bb",
+  "globalgamemanagers.delta",
+  "ad99140bd5a134ba5bd7786c6f36c174a90554e30b9964dfdfc693897606213c"
+ ],
+ "PCBS2_Data/resources.assets": [
+  "30fbc1909a298d0f02842e3bf7ce3db2dba4b8bd69129065bc19d0f901c5eb21",
+  "7262ada2e3d0fb33ebefff4d2be8d9d2ecee779024a1727f11ce71813739f7d7",
+  "resources.assets.delta",
+  "1502790c3b7f6fb40608f93d654be6a4308722d89e7dc406ede57d5956bcc55b"
+ ],
+ "PCBS2_Data/StreamingAssets/aa/catalog.bin": [
+  "55d99879e85d5b451b6370c6f1e65063a31cdbf3cb82aab8afed67ec52a7cb7e",
+  "72d3c512cb50af5f2daf54b940af11429a012785df154bd34ecadfb893c23ea3",
+  "catalog.bin.delta",
+  "350ae26dbe89b754390cf96669813987febbc7d6e93f37eab06a098ece1cd3fa"
+ ],
+ "PCBS2_Data/StreamingAssets/aa/StandaloneWindows64/rog20_v1_aio.bundle": [
+  null,
+  "76b9766a694598677dd9573a3e6c394bbad028de9377b7b266a8b8b4bff5c7fd",
+  "rog20_v1_aio.bundle",
+  "76b9766a694598677dd9573a3e6c394bbad028de9377b7b266a8b8b4bff5c7fd"
+ ],
+ "PCBS2_Data/StreamingAssets/aa/StandaloneWindows64/rog20_v1_case.bundle": [
+  null,
+  "1b46496fd014e40a650156b2ef8deb9419fe10c0f38c2903261ee0714329709d",
+  "rog20_v1_case.bundle",
+  "1b46496fd014e40a650156b2ef8deb9419fe10c0f38c2903261ee0714329709d"
+ ],
+ "PCBS2_Data/StreamingAssets/aa/StandaloneWindows64/rog20_v1_gpu.bundle": [
+  null,
+  "38b50b83637136d9eef61ca1bc74a7bb8f3c24c0e258a9c57c060df76aa86665",
+  "rog20_v1_gpu.bundle",
+  "38b50b83637136d9eef61ca1bc74a7bb8f3c24c0e258a9c57c060df76aa86665"
+ ],
+ "PCBS2_Data/StreamingAssets/aa/StandaloneWindows64/rog20_v1_mb.bundle": [
+  null,
+  "8ca039fcaad4cb51990079b0a4a8e65388c3fdc73da6da88d11a5fdd8ddef99e",
+  "rog20_v1_mb.bundle",
+  "8ca039fcaad4cb51990079b0a4a8e65388c3fdc73da6da88d11a5fdd8ddef99e"
+ ],
+ "PCBS2_Data/StreamingAssets/aa/StandaloneWindows64/rog20_v1_psu.bundle": [
+  null,
+  "73530d3986dc851c55960c0407e96852bb69f9b15bf1aff8b5b0325c6a1df392",
+  "rog20_v1_psu.bundle",
+  "73530d3986dc851c55960c0407e96852bb69f9b15bf1aff8b5b0325c6a1df392"
+ ],
+ "PCBS2_Data/StreamingAssets/aa/StandaloneWindows64/rog20_v1_ram.bundle": [
+  null,
+  "272dc7ce1b196b1889eebd3c9b4031604a098174efb03dd16354201ea4d22e75",
+  "rog20_v1_ram.bundle",
+  "272dc7ce1b196b1889eebd3c9b4031604a098174efb03dd16354201ea4d22e75"
+ ],
+ "PCBS2_Data/sharedassets0.assets": [
+  "f7bff66ae2ae00971c4428c90eb5ddcf3326dd452fb096d649d433beb63dd787",
+  "f5fc58f57175275f5844583bc4b29d56e1e4ef91adff1f4591cd2849e1cf2a3e",
+  "sharedassets0.assets.delta",
+  "d05c37d1607ebc2b35bfae84b5bc2ab9a61370da11b71312b6f72b4e47ddb2b1"
+ ],
+ "BepInEx/plugins/ROG20Crate/0.ac": [
+  null,
+  "e4099c33555119b990fe95caa5a84b8dc82410f18ea7f8f37918b8cb181ac53b",
+  "0.ac",
+  "e4099c33555119b990fe95caa5a84b8dc82410f18ea7f8f37918b8cb181ac53b"
+ ],
+ "BepInEx/plugins/ROG20Crate/1.ac": [
+  null,
+  "ac29ea45969d74c6ae573c6b1b22486c0c06c1b8064c4500f5e8e01738d7f082",
+  "1.ac",
+  "ac29ea45969d74c6ae573c6b1b22486c0c06c1b8064c4500f5e8e01738d7f082"
+ ],
+ "BepInEx/plugins/ROG20Crate/2.ac": [
+  null,
+  "0e50f16d404b972e43b5e63e25f234d79a5c6d9dab5f1c370afe678eb64d6743",
+  "2.ac",
+  "0e50f16d404b972e43b5e63e25f234d79a5c6d9dab5f1c370afe678eb64d6743"
+ ],
+ "BepInEx/plugins/ROG20Crate/3.ac": [
+  null,
+  "cdff66a457ead762203ba120393b5076816c138413db63ed2cd4e6c25733c201",
+  "3.ac",
+  "cdff66a457ead762203ba120393b5076816c138413db63ed2cd4e6c25733c201"
+ ],
+ "BepInEx/plugins/ROG20Crate/4.ac": [
+  null,
+  "e2bd629562ee82f0e88c2b357137c063f564e49af4a34554dede20c7acbb912d",
+  "4.ac",
+  "e2bd629562ee82f0e88c2b357137c063f564e49af4a34554dede20c7acbb912d"
+ ],
+ "BepInEx/plugins/ROG20Crate/5.ac": [
+  null,
+  "553ae0c986b00d068e035dbc80c7d3ac687627cd358e59bb1987fea775ec8be0",
+  "5.ac",
+  "553ae0c986b00d068e035dbc80c7d3ac687627cd358e59bb1987fea775ec8be0"
+ ],
+ "BepInEx/plugins/ROG20Crate/6.ac": [
+  null,
+  "942c981bbf55aaa93d841ba84ae8961b3592550a0de6feafe356732d61a45786",
+  "6.ac",
+  "942c981bbf55aaa93d841ba84ae8961b3592550a0de6feafe356732d61a45786"
+ ],
+ "BepInEx/plugins/ROG20Crate/Anniversary.bc1": [
+  null,
+  "0c6303e750059de21959bee14e1dec254ab45a909ae6333efa50b667be349e6a",
+  "Anniversary.bc1",
+  "0c6303e750059de21959bee14e1dec254ab45a909ae6333efa50b667be349e6a"
+ ],
+ "BepInEx/plugins/ROG20Crate/Classic.intro": [
+  null,
+  "be3c7007cc6e5f747e01a7cff36da24aac96635f27e2e746570e193d6f778043",
+  "Classic.intro",
+  "be3c7007cc6e5f747e01a7cff36da24aac96635f27e2e746570e193d6f778043"
+ ],
+ "BepInEx/plugins/ROG20Crate/Crate.dll": [
+  null,
+  "c72481f3a36cf2a678113a01edfa3759cca80710efad2fc2d99949c381cd5f57",
+  "Crate.dll",
+  "c72481f3a36cf2a678113a01edfa3759cca80710efad2fc2d99949c381cd5f57"
+ ],
+ "BepInEx/plugins/ROG20Crate/decode.py": [
+  null,
+  "4724dc15ccf081a1628c69b3ffaeeec8fa332ab983d3e353b03f818c07fe3406",
+  "decode.py",
+  "4724dc15ccf081a1628c69b3ffaeeec8fa332ab983d3e353b03f818c07fe3406"
+ ],
+ "BepInEx/plugins/ROG20Crate/direction.ac": [
+  null,
+  "193c7d6f7f85c1f7aaeffdb313569cea51ca4a7fa445626cf9256d9f687b3e89",
+  "direction.ac",
+  "193c7d6f7f85c1f7aaeffdb313569cea51ca4a7fa445626cf9256d9f687b3e89"
+ ],
+ "BepInEx/plugins/ROG20Crate/Edition20.intro": [
+  null,
+  "b39dd4675d0b774ae565018df020928355673bd0b768d026f8880d60c2837476",
+  "Edition20.intro",
+  "b39dd4675d0b774ae565018df020928355673bd0b768d026f8880d60c2837476"
+ ],
+ "BepInEx/plugins/ROG20Crate/fx0.ac": [
+  null,
+  "798bf5aa6f81b865f813a2fbf15c8d8844dfaac215b61519b207a61e062cd427",
+  "fx0.ac",
+  "798bf5aa6f81b865f813a2fbf15c8d8844dfaac215b61519b207a61e062cd427"
+ ],
+ "BepInEx/plugins/ROG20Crate/fx1.ac": [
+  null,
+  "cdf212de27e7a740c1f59da2a0aac5e2ff80bfbd08c752df6a141944baedcd0c",
+  "fx1.ac",
+  "cdf212de27e7a740c1f59da2a0aac5e2ff80bfbd08c752df6a141944baedcd0c"
+ ],
+ "BepInEx/plugins/ROG20Crate/fx2.ac": [
+  null,
+  "7b2ba26d15926650b041f94ef14b90df928923139e5b357606ab65cf66ea85d1",
+  "fx2.ac",
+  "7b2ba26d15926650b041f94ef14b90df928923139e5b357606ab65cf66ea85d1"
+ ],
+ "BepInEx/plugins/ROG20Crate/fx3.ac": [
+  null,
+  "fcfbf91ed09734e68e0270aa680130ad504ba64b4e5a5837e685dd050aa271c7",
+  "fx3.ac",
+  "fcfbf91ed09734e68e0270aa680130ad504ba64b4e5a5837e685dd050aa271c7"
+ ],
+ "BepInEx/plugins/ROG20Crate/fx4.ac": [
+  null,
+  "5f4510b9087d97e4e84b2a6a6125705353fb6c4b15bd626c32d2178c289d81ac",
+  "fx4.ac",
+  "5f4510b9087d97e4e84b2a6a6125705353fb6c4b15bd626c32d2178c289d81ac"
+ ],
+ "BepInEx/plugins/ROG20Crate/fx5.ac": [
+  null,
+  "f5299493532afe958790af3265e53e3eb96ef403882702c38051cd106e8b372a",
+  "fx5.ac",
+  "f5299493532afe958790af3265e53e3eb96ef403882702c38051cd106e8b372a"
+ ],
+ "BepInEx/plugins/ROG20Crate/Ribbon.ac": [
+  null,
+  "533cbd58d9fe8395216dc2c3d7217244c85924136f492b51b76e7c2ec6880254",
+  "Ribbon.ac",
+  "533cbd58d9fe8395216dc2c3d7217244c85924136f492b51b76e7c2ec6880254"
+ ],
+ "BepInEx/plugins/ROG20Crate/ROG-20-Astral.ac": [
+  null,
+  "e948b3f54480642b60a34cdf956391504d6e2dc2e7eb2049ea4b59831527adab",
+  "ROG-20-Astral.ac",
+  "e948b3f54480642b60a34cdf956391504d6e2dc2e7eb2049ea4b59831527adab"
+ ],
+ "BepInEx/plugins/ROG20Crate/ROG-20-Ryujin.ac": [
+  null,
+  "9f2d79f239ce1ecca27cecfc83fb61c9aabe936ba0d2fefe9ce09946344a4c60",
+  "ROG-20-Ryujin.ac",
+  "9f2d79f239ce1ecca27cecfc83fb61c9aabe936ba0d2fefe9ce09946344a4c60"
+ ],
+ "BepInEx/plugins/ROG20Crate/Thor.oled": [
+  null,
+  "f2268ded00fad88204ad13970156667004c674b3360869b940777db0dd2435f2",
+  "Thor.oled",
+  "f2268ded00fad88204ad13970156667004c674b3360869b940777db0dd2435f2"
+ ]
+}
